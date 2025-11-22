@@ -1,0 +1,58 @@
+{
+  "name": "buscafarma-backend",
+  "version": "1.0.0",
+  "description": "**-- EXEMPLO**: \"feat: adicao da tela de login\"",
+  "homepage": "https://github.com/Thi4goSer4fim/BuscaFarma-Backend#readme",
+  "bugs": {
+    "url": "https://github.com/Thi4goSer4fim/BuscaFarma-Backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thi4goSer4fim/BuscaFarma-Backend.git"
+  },
+  "license": "ISC",
+  "author": "Thiago Serafim",
+  "type": "commonjs",
+  "main": "server.ts",
+  "scripts": {
+    "start": "ts-node --files src/server.ts",
+    "dev": "nodemon --exec ts-node src/server.ts"
+  },
+  "dependencies": {
+    "@types/multer": "^2.0.0",
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "class-transformer": "^0.5.1",
+    "class-validator": "^0.14.2",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^4.21.2",
+    "express-async-errors": "^3.1.1",
+    "express-rate-limit": "^8.1.0",
+    "figlet": "^1.9.1",
+    "jsonwebtoken": "^9.0.2",
+    "moment-timezone": "^0.6.0",
+    "morgan": "^1.10.1",
+    "multer": "^2.0.2",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^7.0.6",
+    "reflect-metadata": "^0.2.2",
+    "sequelize": "^6.37.7",
+    "uuid": "^8.3.2",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/cookie-parser": "^1.4.9",
+    "@types/cors": "^2.8.19",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/morgan": "^1.9.10",
+    "@types/node": "^24.6.2",
+    "@types/nodemailer": "^7.0.2",
+    "@types/uuid": "^10.0.0",
+    "mysql2": "^3.15.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
